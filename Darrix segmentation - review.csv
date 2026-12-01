@@ -2,11 +2,11 @@
 7,Sue,Elsevier,Director Data Governance & MDM,B,,
 8,Jonas,Bygma,Head of Master Data,B,,
 9,Bent,Danfoss,Head of PIM and DAM in Digital Customer Experience,B,,later
-10,Martin,Eaton,"Head of Master Data Architecture & Governance, ES EMEA",B,check,later
+10,Martin,Eaton,"Head of Master Data Architecture & Governance, ES EMEA",B,,later
 11,Amine,Glencore,Master Data Governance Manager,B,,
-12,Gabriela,Diageo,Global Product Experience Management (PXM) Lead,B,check,later
+12,Gabriela,Diageo,Global Product Experience Management (PXM) Lead,B,,later
 13,Moulisa,Kraft Heinz,Global Head - Master Data Products & Platforms,C,,later
-14,Rohit,Haleon,Enterprise Data Management Application Technology Manager,A,check,later
+14,Rohit,Haleon,Enterprise Data Management Application Technology Manager,A,,later
 15,Laurent,SKF Vertevo,"Head of Global Product Information Management, SKF Vertevo Vehicle Aftermarket",B,,later
 16,Stefanie,Minimax Viking,Project Manager / Product Owner PIM,A,,
 17,Oxana,Zehnder,Head of Group Data Management,B,,later
@@ -35,7 +35,7 @@
 42,Ela,GE HealthCare,"Sr. Manager, Digital Transformation - Data Quality and Governance Operationalization",B,,
 43,Malin,Nobia,Director Data & Analytics and Data Management,B,,later
 44,Deniel,McNaughton-McKay,Product Data Manager,B,,
-45,Ian,Beazley,Data Quality and MDM Lead,B,check,later
+45,Ian,Beazley,Data Quality and MDM Lead,B,,first
 46,Mark,Mitchells & Butlers,Head of Data Management,B,,
 47,Olga,P&G,IT Director in Master Data Services,B,,first
 48,Djeneba,UGAP,Cheffe de groupe - Pôle Référentiel Produits,B,,
@@ -65,23 +65,23 @@
 74,Azhar,Ross Stores,"Group Vice President, Master Data Office",C,,later
 75,Heidi,Staples,"Director, Product Content Strategy & Operations",B,check,
 76,Richard,Action,Head of Product Data Management,B,,later
-77,Adam,H&M,Global Head of Digital Product | Marketing Content | Information Management,C,check,
+77,Adam,H&M,Global Head of Digital Product | Marketing Content | Information Management,C,,
 78,Vinoth,ZF,Head of IT Data Management,B,,first
 79,Ulrich,BSH,Vice President Data Management & MDM Program Manager,C,,
 80,Anna,Siemens,Global IT Head Master Data Management,C,,later
-81,Marek,Blackwoods,Head of Data & Software Engineering,B,check,later
-82,Edward,Colgate-Palmolive,Senior Manager - Global Information Technology - Data Platforms & Master Data Management,B,check,
+81,Marek,Blackwoods,Head of Data & Software Engineering,B,,later
+82,Edward,Colgate-Palmolive,Senior Manager - Global Information Technology - Data Platforms & Master Data Management,A,,
 83,Björn,Balluff,Head of Master Data,B,,later
 84,Shaun,Specsavers,Global Head of Data Governance MDM & COE (OCIO Leadership),C,,
 85,Grant,IEWC,Director Digital Supplier Experience & Data Governance,B,,
 86,Luis,Merck,Global Head of Master Data Management,C,,
 87,Peter,P&G,"Director, Master Data Governance",B,,later
 88,Loa,Nobia,Head of Product Data & Insight,B,,later
-89,Stefano,Geberit,Head of Product Data Management Applications,A,check,later
+89,Stefano,Geberit,Head of Product Data Management Applications,A,,later
 90,Lorenzo,DAB Pumps,Head of Master Data and Simulation,B,,
 91,Carrie,City Electric Supply,Head of Data Management,B,,
 92,Jorge,Auchan,Head of Data Governance,B,,
-93,Hayssam,Grainger,Director of Product Engineering - Product Information Management,A,check,
+93,Hayssam,Grainger,Director of Product Engineering - Product Information Management,A,,
 94,Angelika,Fielmann,Head of Product Data,B,,
 95,Matt,Fortune Brands,Director Product Data & Configuration,B,,
 96,Christopher,TIAA,"Senior Director, Senior Software Development Manager | Master Data Management",C,,
@@ -90,14 +90,14 @@
 99,Brian,Reyes Beverage Group,"Director, Data Management Organization",B,,
 100,Andrew,Wiley,"Sr. Director, Product Data Operations & ERP Data Modernization Lead",C,,
 103,Edward,The Exchange,"Vice President, Omni Master Data and Governance",C,,later
-104,Henk,PERI,Expert Master Data Governance,B,check,later
+104,Henk,PERI,Expert Master Data Governance,A,,first
 105,Jorg,ZF,Head of Global Product Data Management ZF Aftermarket,B,,later
 106,Steen,Lemvigh-Müller,"Head Of Ecommerce, PIM and CRM",B,,
 107,Markus,Evonik,Head of Enterprise Data Management,B,,
 108,Andrea,GEA,Vice President Data Governance,C,,later
 109,Jan,The Kraft Heinz Company,"Senior Manager, Master Data Global Operations",B,,first
-110,Ksenia,Beazley,Group Data Governance Lead,B,,first
-111,Charles,Investec,Head Of Data Architecture,B,check,
+110,Ksenia,Beazley,Group Data Governance Lead,B,,later
+111,Charles,Investec,Head Of Data Architecture,OUT,check,
 112,Abigail,BlueLinx,"Manager, Master Data Management",B,,first
 113,Sarah,Tessco Technologies,"Director, Data Governance",B,,
 114,Felix,Hach,"Sr. Manager, Master Data Management & Data Governance",B,,
@@ -115,22 +115,22 @@
 126,Luc,Kingfisher plc,Head of Product Data Development & Acting Product Master Data Director,B,,later
 127,Ana,Kimberly-Clark,Associate Director - Global Master Data Steward,B,,later
 128,Amel,Saint-Gobain Distribution Bâtiment France,Responsable PIM,B,,later
-129,Jenna,Ford Motor Company,"eCommerce Senior Product Manager, Product Information Management System",B,check,
-130,Glenda,Agilent Technologies,Digital Product Manager (PIM),B,check,
+129,Jenna,Ford Motor Company,"eCommerce Senior Product Manager, Product Information Management System",A,,
+130,Glenda,Agilent Technologies,Digital Product Manager (PIM),A,,
 131,Luisa,Saint-Gobain Abrasives,"Director, Worldwide Product Information Management",B,,later
 132,Bridgid,PrimeSource Building Products,Director of Master Data,B,,
-136,Chris,Border States,Digital Product Content Manager,B,check,later
+136,Chris,Border States,Digital Product Content Manager,B,,first
 137,Theo J.,Lenze,Head of Product Information,B,,
 138,Steve,City Electrical Factors,Head of Data Management UK & Australia,B,,later
-139,Timo,cosnova GmbH,Senior IT Manager MDM Solutions,B,check,
-140,Farhad,Haleon,Senior Global Content Technology Manager,B,check,later
-141,Katharina,PERI,Managerin Global Master Data Strategy,B,,first
+139,Timo,cosnova GmbH,Senior IT Manager MDM Solutions,A,,
+140,Farhad,Haleon,Senior Global Content Technology Manager,A,check,later
+141,Katharina,PERI,Managerin Global Master Data Strategy,B,,later
 142,Samira,JTI (Japan Tobacco International),Data Governance and MDM Director,B,,
 143,Dwight,Ferguson Enterprises,Product Manager - Master Data Management,B,,
 144,Marko,Siemens,Global Head Master Data Management,C,,later
-145,Yetendra Singh,The Hershey Company,Senior Manager Digital Commerce & Product Information Management Systems,B,check,
+145,Yetendra Singh,The Hershey Company,Senior Manager Digital Commerce & Product Information Management Systems,A,check,
 146,Christian,BayWa AG,Leiter Product Information Management Agrar | Bau | Technik,B,,first
-147,Nicolette,Ahold Delhaize USA,"Manager II, MDM Support",B,check,
+147,Nicolette,Ahold Delhaize USA,"Manager II, MDM Support",A,check,
 148,Sevin,Groupe Clarins,Global Business Process Owner Master Data & Supply Chain Analytics,B,,
 149,Christopher,Sonepar Canada,Director of Master Data Management,B,,later
 150,Corey,Mohawk Industries,"Senior Manager, Product Data & Digital Assets",B,,later
@@ -155,7 +155,7 @@
 171,Valerian,Hexagon Manufacturing Intelligence,Enterprise Data Governance and Master Data Lead,B,,
 172,Cedric,BrÃ¼tsch/RÃ¼egger Tools,Head of PDM,B,,
 173,Karel,Daikin Europe,Product Master Data Governance Manager,B,,later
-174,Shelley,Border States,"Sr Manager, Data Quality & Governance",B,,first
+174,Shelley,Border States,"Sr Manager, Data Quality & Governance",B,,later
 175,Angelina,Sonepar,Director Data Management,B,,later
 176,Fabian,Doka,Head of Product Information Services,B,,
 177,Lutz,medac GmbH,Head Master Data Management,B,,later
@@ -163,7 +163,7 @@
 179,Tatsiana,Miele,Product Owner PIM,A,,
 180,Patrick,R. STAHL Group,Director Master Data,B,,
 181,Raphael,Migros-Genossenschafts-Bund,Head of Product Information Management (PIM/DAM),B,,
-182,Mihai,Saint-Gobain ISOVER,Digital Product Catalog | IT Architecture & Maintenance Manager,A,check,first
+182,Mihai,Saint-Gobain ISOVER,Digital Product Catalog | IT Architecture & Maintenance Manager,A,,first
 183,Matthew,Sherwin-Williams,"IT Manager, Master Data Management",B,check,first
 184,Matthew,Uline,MDM Business Application Manager,A,,
 185,Sarah,General Mills,Data Governance Manager,B,,
@@ -171,7 +171,7 @@
 187,Prasad,Volvo Cars,Sr Master Data Management Architect,A,,
 188,Kathleen,Wegmans Food Markets,IT Product Owner - Product MDM/Supplier MDM,A,,
 189,Andreea Roxana,Viking Europe,"Manager MDM / Marketing Operations / Marketing, Merchandising & Digital",B,,
-190,Ron,Kramp,Head of Product Content,B,check,later
+190,Ron,Kramp,Head of Product Content,B,,later
 191,Matthias,Vion Food Group,Master Data Manager,B,,
 192,Sandro,Action,Product Data Manager Commerce and Supply Chain,B,,first
 193,Marin,Beijer Ref,Global PIM Manager,B,,first
@@ -179,12 +179,12 @@
 195,Roger,RS Group plc,Product Owner PIM,A,,
 196,Peter,Nobia,Master Data Solutions Director,B,,first
 197,Jan,BayWa AG,Manager Master Data,B,,later
-200,Ravi Kumar,Sanofi,Sr. Master Data Management Expert,B,check,
+200,Ravi Kumar,Sanofi,Sr. Master Data Management Expert,A,check,
 201,Sami,Saint-Gobain,IT Supply Chain & Master Data Manager,B,,later
 202,Sonelle,T&G Global Limited,Master Data Quality & Governance Manager,B,,
 203,Lex,Daikin Europe,Customer master data governance architect,A,,first
 204,Sarah,Haleon,MDM Product Owner,A,,first
-205,Wouter,Brady Corporation,Global IT Service Manager - PIM,A,check,first
+205,Wouter,Brady Corporation,Global IT Service Manager - PIM,A,,first
 206,Timo,Kesko - K-Group,Head of K PIM Program,B,,
 207,Mike,Brown-Forman,Senior Manager: Master Data Management,B,,
 208,Alexa,Signify,Head of Data Management Europe,B,,
@@ -193,7 +193,7 @@
 211,Gunnar,Husqvarna Group,Master Data Manager Husqvarna Division,B,,
 212,Claire,Decathlon,Application Manager - PIM (STEP),A,,
 213,Sophie,Eppendorf Group,Managerin Product Information System,B,,
-214,Sandeep,CVS Health,Technical Product Manager MDM,B,check,
+214,Sandeep,CVS Health,Technical Product Manager MDM,A,,
 215,Dorothea,Siemens,Product Owner PIM,A,,first
 216,Sascha,Coop,IT Product Owner [Master Data Management],A,,first
 217,Oliver,HellermannTyton Deutschland,E-Business-Manager Master Data Management,B,,
@@ -209,7 +209,7 @@
 227,Leszek,Lyreco Group,PIM Application Lead (Stibo STEP Application Lead),A,,later
 228,Karoly,SKF Group,Master Data Management & Analytics/Business Intelligence/Data Warehouse - Leader,B,,later
 229,Cathie,Victaulic,Master Data Management Program Manager,B,,
-232,Ana-Maria,Sika,Regional Process Owner MDG Europe and Specialist MDM,B,check,later
+232,Ana-Maria,Sika,Regional Process Owner MDG Europe and Specialist MDM,B,,later
 233,Kiran,GEA,China Country Data Manager,B,check,later
 234,Manuel,The Clorox Company,Assoc Director - MDM Architect,A,,
 235,Jide,McDonald's,Global Implementation/Programme Manager - Product Information Management (PIM),B,,
@@ -236,7 +236,7 @@
 258,Laurence,HermÃ¨s,RÃ©fÃ©rente Master Data Groupe,B,check,later
 259,Aminata,HermÃ¨s,Responsable Master Data / RÃ©fÃ©rentiel,B,,first
 260,Mateusz,UPM,Solution Owner Master Data,A,check,later
-261,Patrick,Coop,Data Manager and Product Owner,A,check,later
+261,Patrick,Coop,Data Manager and Product Owner,A,,later
 262,Omar,Orkla Danmark,Master Data Manager,B,,first
 263,Avani,Unilever,Global MDM Governance Senior Manager,B,,
 264,Karsten,METRO Deutschland GmbH,Lead Logistics and Master Data Management,B,,later
@@ -244,7 +244,7 @@
 266,Raimund,Blum Group,Head of Marketing Product Data Steering,B,,
 267,Karl,Musgrave,Transformation & PIM Manager (PIM Business Owner),B,,
 268,Sarah,Travis Perkins,"Product Owner, Master data management",A,,
-269,Tony,Chick-fil-A,"Principal Technical Program Lead, MDM",A,check,
+269,Tony,Chick-fil-A,"Principal Technical Program Lead, MDM",A,,
 270,Lieve,Etex,Master Data Owner-Business partners data,B,,first
 271,Bikram,Canadian Tire Corporation,"Manager, Merchandising Data Management",B,,later
 272,Dennis,3M,Global Master Data Leader - Customer and Vendor,B,,
@@ -255,8 +255,8 @@
 277,Bjorn,ABB,Global Master Data Management leader,B,,first
 278,Helen,Blackwoods,PIM Platform Lead,A,,first
 279,Cristina,Omron Industrial Automation Europe,Marketing Data Management Architect,A,,
-280,Aditya,Canon EMEA,Masterdata Management - European Business Process Consultant,B,check,
-281,Willi-Gerd,Hager Group,IT Manager PIM Applications,A,check,later
+280,Aditya,Canon EMEA,Masterdata Management - European Business Process Consultant,B,,
+281,Willi-Gerd,Hager Group,IT Manager PIM Applications,A,,later
 282,Olivier,CoopÃ©rative GEDEX // Gedimat - Gedibois,Responsable service Base de donnÃ©es Produits & tarifs,B,,
 283,Sebastian,Rockwell Automation,Customer Master Data Manager,B,,later
 284,Peter,Sartorius,Product Owner PIM and DAM,A,,

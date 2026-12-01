@@ -1,11 +1,11 @@
 B		
 B		
 B		later
-B	check	later
+B		later
 B		
-B	check	later
+B		later
 C		later
-A	check	later
+A		later
 B		later
 A		
 B		later
@@ -36,7 +36,7 @@ B
 B		
 B		later
 B		
-B	check	later
+B		first
 B		
 B		first
 B		
@@ -68,77 +68,77 @@ B		later
 C		later
 B	check	
 B		later
-C	check	
+C		
 B		first
 C		
 C		later
-B	check	later
-B	check	
+B		later
+A		
 B		later
 C		
 B		
 C		
 B		later
 B		later
+A		later
+B		
+B		
+B		
+A		
+B		
+B		
+C		
+C		later
+B		later
+B		
+C		
+		
+		
+C		later
+A		first
+B		later
+B		
+B		
+C		later
+B		first
+B		later
+OUT	check	
+B		first
+B		
+B		
+B		
+B		later
+B		
+B		
+B		first
+C		later
+B		later
+C		
+B		later
+B		first
+B		later
+B		later
+B		later
+B		later
+A		
+A		
+B		later
+B		
+		
+		
+		
+B		first
+B		
+B		later
+A		
 A	check	later
+B		later
 B		
 B		
-B		
+C		later
 A	check	
-B		
-B		
-C		
-C		later
-B		later
-B		
-C		
-		
-		
-C		later
-B	check	later
-B		later
-B		
-B		
-C		later
 B		first
-B		first
-B	check	
-B		first
-B		
-B		
-B		
-B		later
-B		
-B		
-B		first
-C		later
-B		later
-C		
-B		later
-B		first
-B		later
-B		later
-B		later
-B		later
-B	check	
-B	check	
-B		later
-B		
-		
-		
-		
-B	check	later
-B		
-B		later
-B	check	
-B	check	later
-B		first
-B		
-B		
-C		later
-B	check	
-B		first
-B	check	
+A	check	
 B		
 B		later
 B		later
@@ -165,7 +165,7 @@ A
 B		
 B		
 B		later
-B		first
+B		later
 B		later
 B		
 B		later
@@ -173,7 +173,7 @@ B		later
 A		
 B		
 B		
-A	check	first
+A		first
 B	check	first
 A		
 B		
@@ -181,7 +181,7 @@ B		later
 A		
 A		
 B		
-B	check	later
+B		later
 B		
 B		first
 B		first
@@ -191,76 +191,76 @@ B		first
 B		later
 		
 		
-B	check	
-B		later
-B		
-A		first
-A		first
-A	check	first
-B		
-B		
-B		
-B		first
-B		first
-B		
-A		
-B		
-B	check	
-A		first
-A		first
-B		
-B		later
-B		
-B		later
-B		later
-B		later
-B		first
-B		
-B		
-A		
-A		later
-B		later
-B		
-		
-		
-B	check	later
-B	check	later
-A		
-B		
-A		later
-A		
-B		later
-B		later
-B		later
-B		
-B		later
-B		
-A		first
-A		first
-B		
-A		
-B		later
-B		later
-A		
-B		later
-A		
-B		
-		
-		
-B	check	later
-A		
-B	check	later
-B		first
-A	check	later
-A	check	later
-B		first
-B		
-B		later
-A		
-B		
-B		
-A		
 A	check	
+B		later
+B		
+A		first
+A		first
+A		first
+B		
+B		
+B		
+B		first
+B		first
+B		
+A		
+B		
+A		
+A		first
+A		first
+B		
+B		later
+B		
+B		later
+B		later
+B		later
+B		first
+B		
+B		
+A		
+A		later
+B		later
+B		
+		
+		
+B		later
+B	check	later
+A		
+B		
+A		later
+A		
+B		later
+B		later
+B		later
+B		
+B		later
+B		
+A		first
+A		first
+B		
+A		
+B		later
+B		later
+A		
+B		later
+A		
+B		
+		
+		
+B	check	later
+A		
+B	check	later
+B		first
+A	check	later
+A		later
+B		first
+B		
+B		later
+A		
+B		
+B		
+A		
+A		
 B		first
 B		later
 B		
@@ -271,8 +271,8 @@ B
 B		first
 A		first
 A		
-B	check	
-A	check	later
+B		
+A		later
 B		
 B		later
 A		
