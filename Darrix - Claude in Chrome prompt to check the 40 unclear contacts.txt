@@ -1,0 +1,65 @@
+﻿You are helping me check 40 of Martin Kjeldsen's LinkedIn contacts for a campaign. This is Martin's own LinkedIn account, so keeping it safe from restrictions matters more than speed.
+
+ABOUT THE CAMPAIGN
+Martin (Unit of Measure, a consultancy that works only with the STEP platform from Stibo Systems) is building Darrix, a tool that monitors the health of STEP Production environments and alerts teams to unexpected configuration changes and drift from PreProd. Each contact must be put in one group:
+- A. Hands-on: runs, builds, configures or supports the STEP / PIM / MDM platform themselves (platform or product owner of the system, architect, application manager, technical lead, admin, IT owner of the PIM / MDM application).
+- B. Heads and managers: own the data, the team or the processes around STEP / PIM / MDM, but do not run the platform themselves.
+- C. Executives: own a whole function, often several teams or countries (VP, Senior Director, Global Head, Group Director, Chief).
+- OUT: their current role has nothing to do with STEP, Stibo, PIM, MDM or master / product data.
+Rules: a C-level title always means C. Otherwise, if the current role describes configuring, running or supporting STEP / PIM / MDM, choose A. If it is about owning data, teams or processes, choose B.
+
+YOUR TASK
+For each contact below, open the LinkedIn URL and read the headline, the About section and the description of their CURRENT position(s) at the company shown. Then decide the group.
+
+SAFETY
+- Only read. Never message, connect, follow, like, endorse or save anyone.
+- One profile at a time, in one tab. Wait 20 to 40 seconds between profiles, varying the time.
+- Take a 5 to 10 minute break after 20 profiles.
+- If LinkedIn shows any warning, CAPTCHA, verification request or "unusual activity" message, or logs out, STOP immediately and tell me.
+
+OUTPUT
+When you have checked all 40 (or if you have to stop), give me a table with these columns:
+sheet row | name | company | current group | new group (A, B, C or OUT) | still unsure? (yes/no) | reason (one line, quoting the profile)
+Base every decision only on what the profile says. If the profile does not say enough, keep the current group and write "yes" under still unsure.
+
+CONTACTS (sheet row | name | company | title | current group | LinkedIn URL)
+10 | Martin Hampel | Eaton | Head of Master Data Architecture & Governance, ES EMEA | current group: B | https://www.linkedin.com/in/martin-b-hampel-446aa38a
+12 | Gabriela Rozenbaum | Diageo | Global Product Experience Management (PXM) Lead | current group: B | https://www.linkedin.com/in/gabrielarozenbaum
+14 | Rohit Jha | Haleon | Enterprise Data Management Application Technology Manager | current group: A | https://www.linkedin.com/in/rohit-jha-64134911
+23 | Bharadwaj Kannan | Owens Corning | Global MDM Product, Program and Practice Leader | current group: B | https://www.linkedin.com/in/bharadwaj-kannan-6094875
+45 | Ian Peters | Beazley | Data Quality and MDM Lead | current group: B | https://www.linkedin.com/in/petersi
+49 | Oliver Haluch | SKF Vertevo | Head Of Data & AI | current group: B | https://www.linkedin.com/in/oliverhaluch
+75 | Heidi Bain | Staples | Director, Product Content Strategy & Operations | current group: B | https://www.linkedin.com/in/heidi-bain-830b3911
+77 | Adam Ull | H&M | Global Head of Digital Product | Marketing Content | Information Management | current group: C | https://www.linkedin.com/in/adamull
+81 | Marek Prachar | Blackwoods | Head of Data & Software Engineering | current group: B | https://www.linkedin.com/in/marekprachar
+82 | Edward Gora | Colgate-Palmolive | Senior Manager - Global Information Technology - Data Platforms & Master Data Management | current group: B | https://www.linkedin.com/in/edgora
+89 | Stefano Giacomello | Geberit | Head of Product Data Management Applications | current group: A | https://www.linkedin.com/in/stefano-giacomello
+93 | Hayssam Hassaballa | Grainger | Director of Product Engineering - Product Information Management | current group: A | https://www.linkedin.com/in/hayssamh
+104 | Henk van Welij | PERI | Expert Master Data Governance | current group: B | https://www.linkedin.com/in/henk-van-welij-68079539
+111 | Charles Cheli | Investec | Head Of Data Architecture | current group: B | https://www.linkedin.com/in/charles-cheli-9b70073a
+129 | Jenna Shipman | Ford Motor Company | eCommerce Senior Product Manager, Product Information Management System | current group: B | https://www.linkedin.com/in/jennashipman
+130 | Glenda Ferrigno | Agilent Technologies | Digital Product Manager (PIM) | current group: B | https://www.linkedin.com/in/glenda-ferrigno-b6391612
+136 | Chris Ziegelmann | Border States | Digital Product Content Manager | current group: B | https://www.linkedin.com/in/chris-ziegelmann-33322984
+139 | Timo Stöhr | cosnova GmbH | Senior IT Manager MDM Solutions | current group: B | https://www.linkedin.com/in/timostoehr
+140 | Farhad Bengalli | Haleon | Senior Global Content Technology Manager | current group: B | https://www.linkedin.com/in/farhad-b-a0348a28
+145 | Yetendra Singh Chauhan | The Hershey Company | Senior Manager Digital Commerce & Product Information Management Systems | current group: B | https://www.linkedin.com/in/yetendra-singh-chauhan
+147 | Nicolette Lambert | Ahold Delhaize USA | Manager II, MDM Support | current group: B | https://www.linkedin.com/in/nicolette-l-csm-ccmp
+153 | Amanda Prentice | Nestlé | Global Product Manager PXM | current group: B | https://www.linkedin.com/in/amanda-prentice
+154 | Estanislao Montesinos Gomez | LIXIL | IT / Digital Leader Systems of Engagement D2C / DXP / eCommerce / Global PIM/DAM | current group: B | https://www.linkedin.com/in/emg-02061980
+163 | Fredrik Gustafsson | Beijer Ref | Global Data Manager | current group: B | https://www.linkedin.com/in/fredrik-gustafsson-666542111
+182 | Mihai Dobrin | Saint-Gobain ISOVER | Digital Product Catalog | IT Architecture & Maintenance Manager | current group: A | https://www.linkedin.com/in/mihaidobrin
+183 | Matthew Kaiser | Sherwin-Williams | IT Manager, Master Data Management | current group: B | https://www.linkedin.com/in/matthew-kaiser-95123412
+190 | Ron Huiskamp | Kramp | Head of Product Content | current group: B | https://www.linkedin.com/in/ronhuiskamp
+200 | Ravi Kumar Deekonda | Sanofi | Sr. Master Data Management Expert | current group: B | https://www.linkedin.com/in/ravi-kumar-deekonda
+205 | Wouter Geleyte | Brady Corporation | Global IT Service Manager - PIM | current group: A | https://www.linkedin.com/in/woutergeleyte
+214 | Sandeep Rudrabhatla | CVS Health | Technical Product Manager MDM | current group: B | https://www.linkedin.com/in/sandeep-rudrabhatla-54475721
+232 | Ana-Maria Butoianu | Sika | Regional Process Owner MDG Europe and Specialist MDM | current group: B | https://www.linkedin.com/in/ana-maria-butoianu-636062172
+233 | Kiran Gill | GEA | China Country Data Manager | current group: B | https://www.linkedin.com/in/kiran-gill-%E5%90%89%E5%90%AF%E7%84%B6-73b75bb1
+256 | Philopateer Metry | ABB | Motion Data Manager Lead | current group: B | https://www.linkedin.com/in/philopateer-metry
+258 | Laurence Delobelle | Hermès | Référente Master Data Groupe | current group: B | https://www.linkedin.com/in/laurence-delobelle
+260 | Mateusz Protasiuk | UPM | Solution Owner Master Data | current group: A | https://www.linkedin.com/in/mateusz-protasiuk-abab6453
+261 | Patrick Menzi | Coop | Data Manager and Product Owner | current group: A | https://www.linkedin.com/in/patrick-menzi-092617160
+269 | Tony Daily | Chick-fil-A | Principal Technical Program Lead, MDM | current group: A | https://www.linkedin.com/in/tony-w-daily
+280 | Aditya Sukarta | Canon EMEA | Masterdata Management - European Business Process Consultant | current group: B | https://www.linkedin.com/in/aditya-sukarta-28387079
+281 | Willi-Gerd Schmitz | Hager Group | IT Manager PIM Applications | current group: A | https://www.linkedin.com/in/willi-gerd-schmitz-a0702556
+291 | Paulina Gazda | Sherwin-Williams | Application Data Management Manager (EMEA) | current group: B | https://www.linkedin.com/in/paulina-gazda-12a8b6148
