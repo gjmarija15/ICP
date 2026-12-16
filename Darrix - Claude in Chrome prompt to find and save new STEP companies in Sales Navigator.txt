@@ -12,7 +12,7 @@ Step 1 - Google first (not LinkedIn).
 Search Google for the company name exactly as it is on my list, plus the word "LinkedIn" (for example: "Davide Campari Milano N.V. LinkedIn"). Look at the results. If you find the company's LinkedIn company page and it clearly matches (name, industry, country), go to Step 3.
 
 Step 2 - If Step 1 does not clearly find it, find the website first.
-Search Google for the company name exactly as it is on my list (without "LinkedIn") and find the company's official website. Check that the website fits the industry on my list. Then search Google for the LinkedIn company page that matches that website, name, logo and industry.
+Search Google for the company name exactly as it is on my list (without "LinkedIn") and find the company's official website. Check that the website fits the industry on my list. Then look on the website for a link to the company's LinkedIn page: it is often in the footer, the header, or on the "Contact" or "About us" page, usually as a LinkedIn icon. If the website links to it, use that LinkedIn page. If the website has no LinkedIn link, search Google for the LinkedIn company page that matches that website, name, logo and industry.
 
 Step 3 - Check the match.
 Open the LinkedIn company page once and check that the name, logo, industry, website and headquarters or locations match the company on my list.
