@@ -36,7 +36,7 @@ SAFETY (Martin's LinkedIn account must not be restricted)
 - If LinkedIn shows any warning, CAPTCHA, verification request, "unusual activity" or limit message, or logs out, STOP immediately and tell me. Do not retry.
 
 OUTPUT
-After every 15 companies, and when you stop for the day, give me a table in the same order as my list:
+When you have done 50 companies, or whenever you have to stop for any reason (a LinkedIn warning, a limit, or anything else), give me a table of all companies done so far today, in the same order as my list:
 # | company on my list | name on LinkedIn / Sales Navigator | LinkedIn company page URL | Sales Navigator account URL | website | HQ country | saved? (yes / group page / not sure / same page as #) | note
 In the note, always explain when the name is different from my list, when you saved a group page, or why you are not sure.
 
