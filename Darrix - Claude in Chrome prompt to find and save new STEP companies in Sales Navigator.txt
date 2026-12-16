@@ -16,6 +16,7 @@ Search Google for the company name exactly as it is on my list (without "LinkedI
 
 Step 3 - Check the match.
 Open the LinkedIn company page once and check that the name, logo, industry, website and headquarters or locations match the company on my list.
+- The industry on my list does not have to match the LinkedIn industry exactly. LinkedIn often uses a different or more specific category (for example "Food and Beverage Manufacturing" for "Food & Beverage", or "Wholesale Building Materials" for "Wholesale & Distribution"). It only has to make sense for that category.
 - Names will often not match exactly. The name on my list is usually the legal name, and LinkedIn may use a shorter or different name, for example "Davide Campari Milano N.V." = "Campari Group", "Sobeys Capital Inc." = "Sobeys", "Asda Stores Limited" = "Asda". That is fine when the website, industry and country fit.
 - Some companies on my list do not have their own LinkedIn page because they are part of a larger group, for example an IT or service unit ("SAVENCIA IT & DIGITAL SERVICES", "Viessmann IT Service GmbH", "Macy's Systems and Technology, Inc.") or a local entity ("Thermo Fisher Scientific (China) Co. Ltd."). In that case use the group's LinkedIn company page and write in the note: "part of [group name], saved the group page".
 - If two entries on my list lead to the same page (for example the three Sigma Alimentos entities, or "Sodexo Operations, LLC" and "Sodexo SA"), save that page only once and write "same page as #[number]" in the note.
