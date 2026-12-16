@@ -1,23 +1,30 @@
 ﻿You are helping me build a Sales Navigator account list for Martin Kjeldsen's LinkedIn campaign. This is Martin's own account, so keeping it safe from restrictions matters more than speed.
 
+THE LIST TO USE
+Save companies ONLY to this account list: "new STEP users 2026"
+https://www.linkedin.com/sales/accounts/dashboard?listGroup=CUSTOM_LISTS&listId=7533232067799609344
+Do not add, remove or change anything in any other account list or lead list, and do not create any new lists.
+
 TASK
 Below is a numbered list of companies that use the STEP platform from Stibo Systems, with their industry. For each company, in this order:
 1. Search for it in Sales Navigator (Accounts search).
 2. Find the account that is really this company. Check the name, the industry, the website and the headquarters or locations shown on the account page.
-   - Legal names on my list are often longer than the LinkedIn name ("Davide Campari Milano N.V." = "Campari Group", "Sobeys Capital Inc." = "Sobeys"). That is fine.
-   - Some entries are an IT or service unit of a group ("SAVENCIA IT & DIGITAL SERVICES", "Viessmann IT Service GmbH", "Macy's Systems and Technology, Inc."). If that unit has no page of its own, use the main company page and say so in the note. If two entries on my list lead to the same page, say "same page as #" in the note.
-   - Do not pick a different company that only shares a word in the name.
-3. If you are sure it is the right company, save it to the account list [LIST NAME] and note the Sales Navigator account URL.
-4. If you are not sure (several possible matches, a very small or unclear page, or the industry or country does not fit), do NOT save it. Mark it "not sure" and write the possible matches in the note.
+3. Names will often not match exactly. The name on my list is usually the legal name, and the Sales Navigator page may use a shorter or different name. For example "Davide Campari Milano N.V." = "Campari Group", "Sobeys Capital Inc." = "Sobeys", "Asda Stores Limited" = "Asda". Treat these as the same company when the industry, website and country fit.
+4. Some companies on my list do not have their own company page because they are part of a larger group, for example an IT or service unit ("SAVENCIA IT & DIGITAL SERVICES", "Viessmann IT Service GmbH", "Macy's Systems and Technology, Inc.") or a local entity ("Thermo Fisher Scientific (China) Co. Ltd."). In that case, save the group's Sales Navigator company page instead, and write in the note: "part of [group name], saved the group page".
+5. If two entries on my list lead to the same page (for example the three Sigma Alimentos entities, or "Sodexo Operations, LLC" and "Sodexo SA"), save that page only once and write "same page as #[number]" in the note.
+6. Do not pick a different company that only shares a word in the name.
+7. If you are sure it is the right company (or the right group page, as in step 4), save it to the list "new STEP users 2026".
+8. If you are not sure (several possible matches, a very small or unclear page, or the industry or country does not fit), do NOT save it. Mark it "not sure" and write the possible matches and the reason in the note.
 
 SAFETY
-- Only search, open account pages and save to the list. Never message, follow, connect or change anything else.
+- Only search, open account pages and save to the list "new STEP users 2026". Never message, follow, connect, or change anything else.
 - One company at a time. Wait 10 to 20 seconds between companies, and take a 5 minute break after every 30 companies.
 - If LinkedIn shows any warning, CAPTCHA, verification request or limit message, STOP immediately and tell me.
 
 OUTPUT
 After every 30 companies (and at the end), give me a table in the same order as my list:
-# | company on my list | name on Sales Navigator | Sales Navigator account URL | website | HQ country | saved? (yes / not sure) | note
+# | company on my list | name on Sales Navigator | Sales Navigator account URL | website | HQ country | saved? (yes / group page / not sure / same page as #) | note
+In the note, always explain when the name is different from my list, when you saved a group page, or why you are not sure.
 
 COMPANIES
 1. Challenger Group Services Pty Ltd (Financial Services & Insurance)
