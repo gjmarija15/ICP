@@ -1,0 +1,155 @@
+T Outreach Messaging Methodology – BizzBee
+HR
+H1 Why this methodology
+Copy is the single biggest lever in outreach. A strong ICP and a clean database are wasted if the messages read like every other pitch in the prospect's inbox. This document sets out how BizzBee writes outreach messages, so that every campaign starts from the same framework and adapts it to the client's solution and target.
+It combines three sources:
+- **Sweet Leads (Dancho Dimkov), Chapter 3 Copy / Honeycomb Creation**, plus the conversation starters (Ch. 1), nurture (Ch. 5) and optimisation (Ch. 6) chapters.
+- **BizzBee house practice**: the Outreach Messages documents in the client folders (e.g. Inclusive Communication Services, Unit of Measure, Micro-Dyn, Unimission, Sentice, Rambunct, Avancer, EasyHealth, Château Canon Chaigneau).
+- **Field data**: the only campaign results we have documented so far (Sentice, Rambunct, Unimission strategy reviews, 2025–2026).
+Each rule below is tagged by where it comes from: **[Book]**, **[House]** (how we write it today) or **[Data]** (backed by campaign results). Anything without data is a working rule, not a proven one, until we log results (see section 9).
+H1 1. The core principles
+> The sequence goal is a reply, not a meeting: Split the campaign in two. The message sequence (one-to-many) exists to start a conversation. The meeting comes from nurture (one-to-one), which is never templated. [Book]
+> Never end a cold sequence with a "book a call" message: Someone who ignored three messages will not book a call on the fourth. End with free value or a referral ask instead. [Book]
+> A pitch is not a conversation starter: Soft or hard, a pitch doesn't count as a hook. Each message needs a different angle on the prospect's world. [Book]
+> Three or four conversation starters, no more: If none of them get replies, the problem is the target or the topics, not the number of messages. [Book]
+> Targeting beats copy: When people reply but say "we do this in-house" or "we already have a provider", no rewrite will fix it. Change who we target. [Data – Sentice, Unimission]
+> Open with their world, not our credentials: The first line is about the prospect, their role, their market or a signal. Credentials come later, and only when needed. [Book + Data – Rambunct]
+> Short and human: LinkedIn messages read like a chat with a colleague, roughly 50–100 words. Plain words. Fancy vocabulary sounds automated. [Book + Data – Rambunct]
+> One idea, one number, one ask: Each message carries one angle, at most one concrete proof point, and one simple question. [Data – Rambunct]
+> Ask permission before sending links: "Would you like a copy?" / "Shall I send you the link?" A link in an early message looks like spam and skips the reply we want. [Book]
+> Style follows the target, not the client: C-level and regulated sectors → more formal ("Dear Dr."). Start-ups → informal. Non-native English → simpler words. Match UK/US spelling. Write in the prospect's language where the market expects it (DE, FR). [Book + House]
+> LinkedIn is not email: Email has a subject, greeting, body, sign-off and signature, and can be slightly longer and more formal. LinkedIn has none of that. Email copy pasted into LinkedIn underperforms. [Book]
+H1 2. Before writing: the campaign brief
+Never start writing from the client's service list. Fill in this brief from the ICP Research and Client Info documents first. If a field is empty, go back to the ICP.
+TABLE 2600,6480
+| Field | What to decide |
+| Lead service | ONE service for the campaign. Other services come up in nurture. Pick the one whose pain the buyer feels personally and understands without technical knowledge. Technical or abstract services (e.g. GenAI, DevOps) are upsells, not cold openers. [House + Data – Rambunct] |
+| Target persona(s) | Who has the problem AND the budget. Referrers (e.g. vendor account managers) are not buyers. Write one sequence per persona (e.g. Founder vs CTO), ideally from the matching sender profile. [Data – Rambunct, Sentice] |
+| Conversation starters | 3–5 pains per persona, in priority order: 1) role pains (strongest), 2) company-type pains (size, stage, location), 3) industry pains (last resort). Pains must fit the target's situation: a bootstrapped founder and a funded founder worry about different things. [Book] |
+| Signal (if any) | Why this person, why now: job post, funding round, tech stack, regulation change, leadership change, M&A, event attendance, recent post. If we found them through a signal, the message must mention it. [Data – Rambunct] |
+| Entry offer | The low-commitment thing we can give (see section 4). |
+| Proof | The one most relevant credential, number, named client or case study for THIS target. |
+| Channels | LinkedIn only, LinkedIn → email, email → LinkedIn, or parallel. Add InMail for non-accepters with no email. |
+| Language & tone | Language(s), formal/informal, UK/US English. |
+| Words to avoid | Trigger words that put this buyer off (e.g. "outsourcing" for software teams → say "extend your team"). Generic category phrases every competitor uses. [Data – Sentice] |
+H1 3. Pick the playbook: solution × target
+The four-message Duality → Empathy → Credibility → Free value structure is our default, but it isn't right for every client. Choose the playbook from the solution type and the target, then adapt it.
+TABLE 1900,2400,2400,2380
+| Playbook | Use when | Sequence logic | Examples |
+| A. Conversation-led (default) | High-ticket services, consultancies, agencies and generalists. The target may not see the problem yet. The client has a digital side and social proof. | Thank-you / light opener → Duality → Empathy → Credibility → Free value / last call | ICS, Micro-Dyn, BizzBee's own campaigns [Book + House] |
+| B. Signal + entry offer | There is a clear trigger (job post, funding, tech stack, regulation) and an obvious, quantifiable pain. The buyer is a CEO/Founder/owner. | Signal + pain + one number + soft question → different angle / proof → free review or self-assessment → graceful close | Rambunct 2026, Unimission 2026, Sentice 2026 [Data-informed, not yet proven] |
+| C. Research / feedback | Specialist or niche provider, and the target all uses one platform or method. The sender is a credible peer. | Peer invite → ask for input on their frustrations → introduce ourselves + questionnaire (report in return) → call to exchange experience → referral ask | Unit of Measure (Stibo STEP users) [House] |
+| D. Authority / content nurture | Senior boards and C-suite, long buying cycles, regulated sectors. The client publishes content. | Formal thank-you → trigger-based question (leadership change, M&A) → change empathy → introduce firm → offer an article matched to the trigger (with permission) → newsletter invite → keep sharing every few weeks | Avancer [House, client-led] |
+| E. News / product offer | Physical products, distribution, wholesale. The buyer evaluates on specs and price. | News hook (release, award, scores) → proof → offer pricing / samples / local importer | Château Canon Chaigneau [House, client-led] |
+| F. Event-based | Around a conference, trade show or webinar the client attends or runs. | Pre-event: "Will you be at X?" → meet-up offer. Post-event: reference the event → share a takeaway → next step. Non-attendees: share findings after the event. | Unimission AI4Good, Unit of Measure Stibo Connect, webinar follow-ups [House] |
+Rules for choosing:
+- If the client is a consultant or service provider with no clear trigger, use **A**.
+- If a signal can be found for most of the list, use **B**, or add the signal line to A's first message.
+- A client can run two playbooks on two lists (e.g. A for a cold segment, F for event attendees). Keep each list's sequence separate.
+- Playbooks D and E come from clients' own messages. They suit those markets, but they pitch earlier than we would. Use them only when the market expects it, and still ask permission before sending links.
+- Client-written messages that open with a call request in every follow-up (e.g. EasyHealth) are not our house style. If a client insists, write it, note it in the internal notes, and track the results.
+H1 4. Choose the entry offer
+The entry offer is the "free value" in the last message, and in playbook B it's the core of the sequence. Rank the options on three tests [Book]:
+- **Most value to the prospect**: a quick fix to a real problem.
+- **Minimum effort from the prospect**: confirm they want it, answer one question, or spend a few minutes. Not a one-hour call, not a long form, not an account signup.
+- **Minimum effort from us**: something we can give to 30–50 people a week.
+Options, from least to most effort:
+- **Checklist, guide, e-book, article or report**: "Would you like a copy?" [Book, ICS, Avancer]
+- **Short self-assessment or questionnaire (3 minutes)**, with the results report shared in return. [Unit of Measure, Unimission]
+- **Free sample** (e.g. 10 sample leads, a sample translation, wine samples). [Book, Château]
+- **Short recorded demo or free trial** (SaaS). Avoid live demos at this stage. [Book]
+- **Free focused review (20–30 min) of ONE specific risk or area**, e.g. cost review, data sovereignty review, accessibility check, capacity review. It adds to what they already have rather than replacing their provider, so it's easier to say yes to. The bigger engagement comes out of the meeting. [Data – Unimission, Rambunct]
+- **Free one-hour consultation**: only when the sender has exceptional credibility. Otherwise, save it for nurture. [Book]
+H1 5. The default sequence (house structure)
+TABLE 2000,2200,4880
+| Step | Timing | Purpose |
+| Connection request | Day 0 | Get connected, nothing more. Blank or one line. No pitch, ever. |
+| Follow-up 1 | A few hours to 1 day after accepting | Thank them + light opener, or duality. Human, no pitch. |
+| Follow-up 2 | +3 days | Duality or empathy, from a new angle. |
+| Follow-up 3 | +2 days | Credibility: "Sorry, I jumped into questions without introducing myself…" |
+| Follow-up 4 | +3 days | Last call: free value and/or referral ask, polite goodbye, door left open. |
+| InMail | For non-accepters with no email | One shot: straight to the point, social proof, one question. |
+| Email 1–3 | Starts 1 week after the last LinkedIn message (or 1 week after an unaccepted invite), then +4 days each | Stand-alone emails that also continue the LinkedIn thread. Each one takes a different angle. |
+Variations:
+- **Short version (playbook B):** invite → message on day 1 → email on day 4 → one-line LinkedIn nudge on day 8 → closing email on day 14.
+- **Parallel channels:** make LinkedIn and email complement each other, but each must make sense on its own for someone who only sees one channel. [Book]
+- **Manual campaigns:** like, or briefly comment on, their latest relevant post before inviting. Keep comments specific and understated. Skip gushing lines like "you deserve a prize". [House]
+- After four ignored LinkedIn messages, remove the person from the sequence. Only send another message if it has a real purpose (webinar invite, event, relevant news). Don't put people who finished a full sequence into a new one on the same list. [Book + Data – Sentice, Rambunct]
+H1 6. How to write each message
+H2 Connection request
+- Generic (for less active profiles): "Hi [First name], I'd love to connect." / "Hi [First name], happy to connect!" / blank.
+- Personalised (for active profiles or shared ground): mutual connections, same group, a recent post, the same niche ("we have a lot of connections in common in the PIM/MDM space").
+- Never pitch, never state intent. A pitch in the invite lowers acceptance. [Book]
+H2 Follow-up 1: opener / duality
+Aim: the easiest possible reply. Duality (an either/or with no right answer) gets far more replies than an open pitch, because people like to give their opinion. [Book]
+Skeleton: thanks for connecting → "I've been speaking with a few [role/peers] about [topic]. Some think [A], others think [B]." → "Curious, what's your experience?"
+Alternatives: a friendly role-relevant question ("How's 2026 planning looking?"), or a signal line ("Saw [Company] is hiring a [role] / just raised…").
+H2 Follow-up 2: empathy
+Aim: show we understand their problem better than anyone else who has messaged them. People like to complain even more than they like to give opinions. [Book]
+Skeleton: "I had a thought…" / "Something I hear a lot from [role] is…" → describe the pain accurately in their words → a question about how they handle it now.
+The more precisely the pain is described, the better it lands. Use the ICP's role-level pains here.
+H2 Follow-up 3: credibility
+Aim: for people who haven't replied because they don't know if we're worth talking to.
+Skeleton: "Sorry, I jumped into questions without properly introducing myself." → name, role, company in one sentence of value → the one or two credentials most relevant to THIS target → social proof (number of clients, named clients, years) → offer with permission: "If useful, I can share a short case study / name a few clients in [country]."
+No links, no testimonials pasted in. Ask first. [Book + House]
+H2 Follow-up 4: last call and free value
+Aim: a graceful exit that leaves a positive impression.
+Skeleton: an understanding line ("I guess you're busy / probably away") → "I'll stop here so I don't become annoying" → the entry offer: "Would you like a copy?" / "Shall I send the link?" → optional referral ask: "If someone else on your team handles this, could you point me to them?"
+Write 2–3 versions with different offers so the client can choose or A/B test. [House]
+H2 InMail
+One shot. Subject line of a few words about their world. Open with a question or insight about them → one short paragraph on who we are and our proof → "Would a short call be worth it?" or an offer. Assume they're busy and get to the point. [House]
+H2 Email
+- Subject: short, lowercase-feeling, about them or a question ("Quick question about [Company]'s [area]").
+- Email 1 can reference LinkedIn ("I reached out on LinkedIn, but thought email might be easier").
+- Each email gives a new angle: curiosity/insight → who we are + proof → free value / close the loop.
+- Signature with name, role, company and one credential line (e.g. "AWS Advanced Consulting Partner").
+H2 Human markers and words to avoid
+Use: "By the way", "I had a thought", "I mean", "Sorry", "Curious…", "Happy to", contractions, and peer framing ("fellow [role]", "people who bring events to life").
+Avoid: "I hope this message finds you well", "revolutionise", "seamless", "cutting-edge", "ready-to-go team", "synergy", "we are a leading…", the word FREE in capitals, emoji bullet lists, more than one question per message, links before permission, and Calendly links in cold messages.
+H1 7. Plan the replies (the chess map)
+Under every follow-up, the Outreach Messages document gives **suggested responses**: the likely reply types and where to steer each one. This is a direction, not a script. [Book + House]
+- **They agree / share a problem:** ask an open question ("How do you mean?", "What have you tried so far?", "Is it working?"). Share a short experience of our own so it doesn't feel like an interview.
+- **They say it's not a problem:** "You might be one of the lucky ones." Then gently ask how they handle it now and whether they're happy with the results.
+- **They already have a provider / do it in-house:** don't argue. Offer something that adds to what they have (a second opinion, a review of one specific risk), or leave the door open. If this reply is common across the list, flag it as a targeting problem.
+- **Not interested:** a polite "Why not?", once. Then goodbye, and keep sharing content on the profile.
+- **Wrong person:** ask for a referral, then connect with that person mentioning who referred us.
+Nurture moves people through the obstacles in order: **Response → Problem** (they must state the problem themselves before we pitch) **→ Solution** (why ours beats the alternatives) **→ Meeting** (suggest it only now) **→ Transfer** (hand-over to whoever takes the call). [Book]
+H1 8. Quality check before sending to the client
+- The brief (section 2) is filled in from the ICP, and the lead service is ONE service.
+- The playbook is chosen and its logic is written in the Strategy section.
+- Each message has one angle, and no two messages repeat the same hook.
+- The first line of every message is about the prospect.
+- LinkedIn messages are roughly 50–100 words. The invitation has no pitch.
+- No link or call request before permission or before the credibility step, unless it's playbook B's soft question.
+- Signal lines are included wherever the list was built from a signal.
+- Placeholders are consistent ([FIRST_NAME], [COMPANY]), and so is the language/spelling (UK/US, DE/FR versions).
+- Each follow-up has a purpose paragraph and suggested responses.
+- There are 2–3 versions for the last message (for choosing or A/B testing).
+- Read every message aloud: would you send it to a colleague you respect?
+H1 9. Measure and learn
+Every campaign's results feed back into this methodology. Track per sequence and per sender profile:
+TABLE 3000,6080
+| Metric | What it tells us |
+| Acceptance rate (accepted ÷ invites) | Profile strength, invite wording, how active the target is. Sentice benchmark: 24–33%. [Data] |
+| Reply rate (replies ÷ accepted, and ÷ sent) | Whether the conversation starters resonate. Sentice: ~4.8% of sent (~18% of accepted). [Data] |
+| Positive reply rate (interested ÷ replies) | Targeting quality. Sentice: 7% interested out of 249 replies, driven by "in-house" objections. This was a targeting problem, not a copy problem. [Data] |
+| Meetings and conversions | Offer, nurture and sales hand-over. Sentice: 9 meetings, 0 clients. Check the meeting stage, not the copy. [Data] |
+How to diagnose:
+- **Low acceptance** → sender profile, invite text, or an inactive target.
+- **Accepted but few replies** → the topics don't hit a real pain, or they're too abstract (e.g. GenAI as an opener). Change the hooks first. If replies are still low, change the target.
+- **Replies, but mostly "not interested / in-house / have a provider"** → wrong company type or wrong entry offer. Retarget, or switch to an offer that adds to what they have.
+- **Meetings but no clients** → the problem is after the meeting, not in the copy.
+- Track positive replies and meetings, not acceptance. Watch for list exhaustion: stop re-contacting people who already finished a sequence. [Data]
+Log every campaign in one line: client, playbook, persona, lead service, entry offer, invites, accepted %, reply %, positive %, meetings, and what we'd change. After 10–15 logged campaigns we can replace these working rules with proven ones.
+H1 10. The Outreach Messages document (house format)
+Every client gets one document per campaign or persona, versioned 1.0, 1.1, 1.2…, with these sections in order:
+- **Intro**: why cold messages build rapport rather than pitch, why every client is different, and how LinkedIn differs from email. Include the campaign's main purpose.
+- **The Solution**: the lead service for this campaign, and why only one.
+- **Target Audience**: geography, industry, company size, roles.
+- **The Strategy**: the playbook, number of messages, channels, delays, when email starts, InMail, and manual vs automated steps.
+- **Post comment suggestions**: manual campaigns only.
+- **LinkedIn messages**: invitation suggestions (generic + personalised), then Follow-ups 1–4. Each follow-up has its timing, a purpose paragraph, the message (with versions where useful) and suggested responses.
+- **InMail**.
+- **Email messages 1–3**: subject, body, purpose.
+- **Other languages**, if needed, directly under each English message.
+Good examples to model: Inclusive Communication Services (playbook A, LinkedIn + email + InMail), Unit of Measure final version (playbook C), Micro-Dyn 2.0 (A, with detailed suggested responses), and Unimission New Outreach Strategy 2026 (B + bilingual).
