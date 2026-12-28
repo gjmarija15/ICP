@@ -27,7 +27,7 @@ Unclear cases:
 ALWAYS SKIP
 - Marketing, brand, communication, e-commerce content, sales and customer service roles, unless the current role clearly shows they own or run the PIM / STEP system.
 - Hands-on data entry roles: data steward, content specialist, catalogue specialist, data entry, translators, unless the current role shows they administer STEP.
-- Consultants, freelancers, implementation partners, agencies and system integrators working for another company (partners or competitors, not customers).
+- Consultants, freelancers, implementation partners, agencies and system integrators working for another company (partners or competitors, not customers). In-house consultants employed by the STEP company itself (e.g. "Inhouse Consultant PIM") are fine.
 - Anyone currently working at Stibo Systems.
 - Students, interns, and people with no current position.
 - Anyone in the ALREADY REVIEWED log at the bottom of this prompt.
@@ -39,12 +39,12 @@ UP TO 4 PEOPLE PER COMPANY
 
 FIRST OR LATER
 - Only fill this in when 2 or more Targets work at the same company. Leave it empty for a company with only 1 Target so far.
-- The most hands-on person at the company is "first" (A before B, B before C). All others are "later". C is always "later".
+- The most hands-on person at the company is "first" (A before B, B before C). All others are "later". A C person is always "later" when someone from A or B at the same company is on the list.
 - Targets already sent to me in an earlier batch are final. If a new Target belongs to a company that already had a Target in an earlier batch, mark the new one "later". If that earlier Target had an empty "first or later" because they were the only one, tell me their name so I can change them to "first".
 
 DECISIONS
 - Target: current role at a company from the account list, fits group A, B or C, not in an ALWAYS SKIP category, and the company has fewer than 4 Targets.
-- Maybe: not enough information on the profile to decide. Say what is missing.
+- Maybe: not enough information on the profile to decide, for example a platform-type title (Application Manager, Solution Architect, IT Manager, Product Owner) with no description of the current role. Say what is missing.
 - Skip: everything else.
 Base every decision only on what is on the profile. Do not guess.
 
